@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web-d Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+
+        <div id="quiz-section">
+            <div id="head">
+                <div id="quiz-heading"><h2>JS Quiz web-app</h2></div>
+                <div id="time-left">Time left : <span id="time">15</span>s</div>
+            </div>
+    
+            <div id="question-stats">
+                <div><span id="current-question">1</span>/5</div>
+                <div id="score">Score : 0</div>
+            </div>
+    
+            <div id="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+
+            <div id="question">
+                <h2>Question appears here</h2>
+            </div>
+    
+            <div id="options">
+                <button class="answer">Option 1</button>
+                <button class="answer">Option 2</button>
+                <button class="answer">Option 3</button>
+                <button class="answer">Option 4</button>
+            </div>
+    
+            <div id="next">
+                <button id="next-btn" disabled>Next</button>
+            </div>
+        </div>
+
+        <div id="result-section" class="hidden">
+            <h2 id="quiz-completed">Quiz completed!</h2>
+            <br>
+            <p>Click below to restart the quiz</p>
+            <br>
+            <h3 id="final-score"></h3>
+
+            <button id="restart-btn">Restart Quiz</button>
+        </div>
+
+        <script src="script.js"></script>
+    </div>
+</body>
+</html>
