@@ -68,6 +68,7 @@ const nextbtn = document.getElementById("next-btn");
 const bar = document.getElementById("progress-bar");
 
 function showquestion(index){
+    starttimer();
     for(let i=0; i<4; i++){
         optionelement.children[i].disabled = false;
         optionelement.children[i].classList.remove("correct", "wrong");
@@ -82,7 +83,7 @@ function showquestion(index){
     questionelement.innerText = questions[index].question;
     current.innerText = `${currentquestionindex+1}`;
     bar.style.width = `${((currentquestionindex+1)/questions.length)*100}%`;
-    starttimer();
+    
 }
 
 restartbtn.addEventListener("click", ()=>{
@@ -114,6 +115,7 @@ function disable(){
 function starttimer(){
     clearInterval(timer);
     timeleft=15;
+    timeelement.innerText = `${timeleft}`;
     timer = setInterval( ()=> {
         timeleft--;
         timeelement.innerText = `${timeleft}`;
